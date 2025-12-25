@@ -1,10 +1,21 @@
 .header {
+  position: sticky;
   display: flex;
   justify-content: center;
   margin-top: 4rem;
+  top: 0;
 }
 
 .header__wrapper {
   width: 100%;
   max-width: var(--max-container-width);
+  display: flex;
+  margin-inline: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.my-name {
+  font-weight: 600;
+  color: var(--deep-green);
 }

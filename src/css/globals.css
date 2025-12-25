@@ -1,12 +1,24 @@
-* {
+@font-face {
+  font-family: estedad-fd;
+  src: url(../assets/fonts/Estedad-FD.woff2) format(woff2);
+  font-display: fallback;
+}
+
+/* * {
   outline-offset: -1px;
-  outline-color: aquamarine;
-  outline-width: 1px;
+  outline-color: rgba(0, 0, 0, 0.2);
   outline-style: solid;
+} */
+
+:root {
+  font-family: estedad-fd, sans-serif;
+  background-color: white;
+  background-size: 30px 30px;
+  background-image: conic-gradient(at 4px 4px, transparent 75%, #f4f4f4 75%);
 }
 
 #root {
   display: flex;
   flex-direction: column;
-  min-height: 100dvh;
+  min-height: 200dvh;
 }

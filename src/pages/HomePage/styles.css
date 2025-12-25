@@ -1,0 +1,35 @@
+.hero__wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-top: 4rem;
+  align-items: center;
+  color: var(--deep-green);
+}
+
+.hero__header {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.hero-header__text {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.hero-header__image {
+  width: 60px;
+  height: 85px;
+}
+
+.hero__subtitle {
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.hero__arrow-down {
+  margin-top: 1rem;
+  width: 50px;
+  height: 100px;
+}

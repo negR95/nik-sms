@@ -1,0 +1,39 @@
+.button-component {
+  all: unset;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding-inline: 1rem;
+  color: var(--deep-green);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-weight: bold;
+  border-radius: 12px;
+}
+
+.button-component--outlined {
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--stroke);
+}
+
+.button-component--pill {
+  border-radius: 32px;
+}
+
+.button-component--deep-green {
+  background-color: var(--deep-green);
+  color: white;
+}
+
+.button-component--light-green {
+  background-color: var(--light-green);
+  color: var(--deep-green);
+}
+
+.button-component--neutral {
+  background-color: transparent;
+  color: var(--sec-txt);
+}

@@ -8,3 +8,7 @@
 @import url(../layout/Footer/styles.css);
 
 /* COMPONENTS */
+@import url(../components/Button/styles.css);
+
+/* PAGES */
+@import url(../pages/HomePage/styles.css);
