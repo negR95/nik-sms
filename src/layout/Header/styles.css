@@ -18,4 +18,5 @@
 .my-name {
   font-weight: 600;
   color: var(--deep-green);
+  background: white;
 }

@@ -1,3 +1,4 @@
+/* HERO */
 .hero__wrapper {
   display: flex;
   flex-direction: column;
@@ -32,4 +33,20 @@
   margin-top: 1rem;
   width: 50px;
   height: 100px;
+}
+
+/* SECTION */
+.section__wrapper {
+  margin-top: 1rem;
+}
+
+.section-header {
+  color: var(--deep-green);
+  font-weight: bold;
+  justify-content: space-between;
+}
+
+.section-header__persian-part {
+  display: flex;
+  gap: 0.5rem;
 }

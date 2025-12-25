@@ -9,6 +9,7 @@
 
 /* COMPONENTS */
 @import url(../components/Button/styles.css);
+@import url(../components/Paper/styles.css);
 
 /* PAGES */
 @import url(../pages/HomePage/styles.css);

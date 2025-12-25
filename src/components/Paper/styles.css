@@ -1,0 +1,22 @@
+.paper-component {
+  display: flex;
+  padding: 24px;
+  flex-direction: var(--paper-direction);
+  gap: var(--paper-gap);
+}
+
+.paper-component--gray {
+  background-color: var(--light-color);
+}
+
+.paper-component--white {
+  background-color: white;
+}
+
+.paper-component--radius-md {
+  border-radius: 16px;
+}
+
+.paper-component--radius-lg {
+  border-radius: 40px;
+}

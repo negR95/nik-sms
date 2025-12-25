@@ -13,7 +13,12 @@ export const Button = (props = {}) => {
   } = props;
 
   return element.button({
-    className: cx("button-component", variants[variant], colors[color]),
+    className: cx(
+      "button-component",
+      variants[variant],
+      colors[color],
+      className
+    ),
     ...rest,
   });
 };

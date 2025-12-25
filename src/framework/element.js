@@ -1,13 +1,19 @@
 import { CHILDREN_SYMBOL } from "./consts.js";
 
-const createElement = (tag = "div", defaultProps = {}) => {
+const createElement = (tag = "div") => {
   return (props = {}) => {
     const element = document.createElement(tag);
-    const { children, style, ...attributes } = { ...defaultProps, ...props };
+    const { children, style, ...attributes } = props;
 
     if (style) {
       if (typeof style === "object") {
-        Object.assign(element.style, style);
+        for (const [key, value] of Object.entries(style)) {
+          if (key.startsWith("--")) {
+            element.style.setProperty(key, value);
+          } else {
+            element.style[key] = value;
+          }
+        }
       } else if (typeof style === "string") {
         element.style.cssText = style;
       }

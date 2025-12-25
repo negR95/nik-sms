@@ -2,4 +2,5 @@ export const iconsList = {
   "hamburger-menu": "./src/assets/icons/hamburger-menu.svg",
   closed: "./src/assets/icons/closed.svg",
   chevron: "./src/assets/icons/chevron.svg",
+  "light-green-dot": "./src/assets/icons/light-green-dot.svg",
 };
