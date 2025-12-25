@@ -3,12 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/normalize.css" />
-    <link rel="stylesheet" href="./css/styles.css" />
-    <title>Nik SMS</title>
+    <link rel="preload" href="./src/css/normalize.css" as="style" />
+    <link rel="preload" href="./src/css/styles.css" as="style" />
+    <link rel="stylesheet" href="./src/css/normalize.css" />
+    <link rel="stylesheet" href="./src/css/styles.css" />
+    <title>NIK SMS</title>
   </head>
 
   <body>
-    <script src="./scripts/main.js" type="module" defer></script>
+    <div id="root"></div>
+    <script src="./src/main.js" type="module" defer></script>
   </body>
 </html>

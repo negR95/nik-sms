@@ -1,0 +1,10 @@
+@import url(./normalize.css);
+@import url(./globals.css);
+@import url(./vars.css);
+
+/* LAYOUT */
+@import url(../layout/Header/styles.css);
+@import url(../layout/Main/styles.css);
+@import url(../layout/Footer/styles.css);
+
+/* COMPONENTS */

@@ -1,0 +1,12 @@
+* {
+  outline-offset: -1px;
+  outline-color: aquamarine;
+  outline-width: 1px;
+  outline-style: solid;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}

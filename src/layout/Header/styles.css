@@ -1,0 +1,10 @@
+.header {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.header__wrapper {
+  width: 100%;
+  max-width: var(--max-container-width);
+}

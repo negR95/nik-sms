@@ -1,0 +1,10 @@
+.main {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.main__wrapper {
+  width: 100%;
+  max-width: var(--max-container-width);
+}
