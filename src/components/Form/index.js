@@ -1,20 +1,7 @@
 import { element } from "../../framework/element.js";
 import { Icon } from "../Icon/index.js";
-
-const FormGroup = ({ label, placeholder, type = "text" }) => {
-  return element.div({
-    className: "sf-group",
-    children: [
-      element.label({ className: "sf-label", children: [label] }),
-      element.input({
-        type: type,
-        className: "sf-input",
-        placeholder: placeholder,
-        dir: "rtl", // Ensure placeholder text aligns correctly
-      }),
-    ],
-  });
-};
+import { Input } from "../Input/index.js";
+import { Button } from "../Button/index.js";
 
 const PasswordRule = (text) => {
   return element.div({
@@ -30,12 +17,70 @@ export const SignupForm = () => {
   return element.div({
     className: "signup-form-container",
     children: [
-      // Left Side: Green Visual Panel
+      element.div({
+        className: "sf-content-panel",
+        children: [
+          element.form({
+            onsubmit: (e) => e.preventDefault(),
+            className: "sf-form",
+            children: [
+              Input({
+                label: "نام کاربری",
+                placeholder: "مثلا : حمیدرضا",
+              }),
+              Input({
+                label: "شماره تماس",
+                placeholder: "مثلا : ۰۹۱۲۱۱۴۴۵۵۸۸",
+                type: "tel",
+                dir: "rtl",
+              }),
+              Input({
+                label: "رمزعبور",
+                placeholder: "رمز عبور مورد نظر خود را وارد کنید ...",
+                type: "password",
+                required: true,
+                minlength: 8,
+                pattern: "(?=.*d)(?=.*[؟-#%])(?=.*[A-Za-z0-9؟-#%]).{8,}",
+                title: "این قسمت ضروری است!",
+              }),
+
+              element.div({
+                className: "sf-rules-list",
+                children: [
+                  PasswordRule("حداقل باید ۸ حرف باشد"),
+                  PasswordRule("باید شامل عدد باشد"),
+                  PasswordRule("شامل حروف خاص مثل : ؟ - # % باشد"),
+                ],
+              }),
+
+              element.div({
+                className: "sf-actions",
+                children: [
+                  Button({
+                    type: "submit",
+                    style: { height: "44px", flex: 1 },
+                    children: [Icon({ icon: "users" }), "ثبت نام"],
+                  }),
+                  Button({
+                    variant: "outlined",
+                    color: "neutral",
+                    style: { height: "44px", paddingInline: "32px" },
+                    type: "button",
+                    children: "انصراف",
+                  }),
+                ],
+              }),
+            ],
+          }),
+        ],
+      }),
+
       element.div({
         className: "sf-visual-panel",
         children: [
           element.h2({
             className: "sf-slogan",
+            dir: "ltr",
             children: [
               element.div({ children: ["Let’s Make"] }),
               element.div({
@@ -49,80 +94,14 @@ export const SignupForm = () => {
               }),
               element.div({ children: ["World"] }),
               element.div({
-                style: "position: relative; display: inline-block;",
-                children: [
-                  element.span({ children: ["together"] }),
-                  element.span({
-                    className: "sf-sparkles",
-                    children: ["✨"], // Simple emoji as decorative spark
-                  }),
-                ],
+                children: [element.span({ children: ["together"] })],
               }),
             ],
           }),
-          // The Smiley Bridge Icon
+
           element.div({
             className: "sf-bridge-icon",
-            children: [
-              Icon({ name: "smile", size: 28, color: "#0e3d0e" }), // Dark green icon
-            ],
-          }),
-        ],
-      }),
-
-      // Right Side: Form Content
-      element.div({
-        className: "sf-content-panel",
-        children: [
-          element.form({
-            onsubmit: (e) => e.preventDefault(),
-            className: "sf-form",
-            children: [
-              FormGroup({
-                label: "نام کاربری",
-                placeholder: "مثلا : حمیدرضا",
-              }),
-              FormGroup({
-                label: "شماره تماس",
-                placeholder: "مثلا : ۰۹۱۲۱۱۴۴۵۵۸۸",
-                type: "tel",
-              }),
-              FormGroup({
-                label: "رمزعبور",
-                placeholder: "رمز عبور مورد نظر خود را وارد کنید ...",
-                type: "password",
-              }),
-
-              // Password Rules
-              element.div({
-                className: "sf-rules-list",
-                children: [
-                  PasswordRule("حداقل باید ۸ حرف باشد"),
-                  PasswordRule("باید شامل عدد باشد"),
-                  PasswordRule("شامل حروف خاص مثل : ؟ - # % باشد"),
-                ],
-              }),
-
-              // Buttons
-              element.div({
-                className: "sf-actions",
-                children: [
-                  element.button({
-                    className: "sf-btn-cancel",
-                    type: "button",
-                    children: ["انصراف"],
-                  }),
-                  element.button({
-                    className: "sf-btn-submit",
-                    type: "submit",
-                    children: [
-                      element.span({ children: ["ثبت نام"] }),
-                      Icon({ name: "user-plus", size: 20, color: "white" }),
-                    ],
-                  }),
-                ],
-              }),
-            ],
+            children: [Icon({ icon: "smile" })],
           }),
         ],
       }),

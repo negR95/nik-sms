@@ -21,6 +21,8 @@
   background-color: white;
   background-size: 30px 30px;
   background-image: conic-gradient(at 4px 4px, transparent 75%, #f4f4f4 75%);
+  background-attachment: fixed;
+  background-position: center;
 }
 
 #root {

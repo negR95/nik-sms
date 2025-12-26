@@ -1,35 +1,30 @@
 .signup-form-container {
   display: flex;
-  background-color: #ffffff; /* White card background */
-  border-radius: 30px; /* Outer card radius */
-  /* If the image shows padding inside the main card before the green starts, we can add padding here */
-  /* However, looking at the image, it seems the green panel is a child with margin/padding? */
-  /* Let's go with a flex container that acts as the card. */
+  background-color: #ffffff;
+  border-radius: 30px;
   width: 100%;
-  min-height: 550px;
+  min-height: 480px;
   position: relative;
-  overflow: hidden; /* Ensures contents respect border radius */
+  overflow: hidden;
 }
 
-/* --- Left Visual Panel --- */
 .sf-visual-panel {
-  flex: 0 0 40%; /* Takes up 40% width */
-  background-color: #dfffc9; /* Lime green background */
+  flex: 0 0 40%;
+  background-color: var(--light-green);
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: 60px;
   position: relative;
-  /* In the design, the green area has rounded corners too */
   margin: 15px;
   border-radius: 20px;
 }
 
 .sf-slogan {
-  font-family: sans-serif; /* Use a bold sans-serif */
+  font-family: sans-serif;
   font-size: 3rem;
   font-weight: 800;
-  color: #052e05; /* Dark green text */
+  color: var(--deep-green);
   line-height: 1.2;
   margin: 0;
 }
@@ -38,9 +33,8 @@
   background-color: white;
   padding: 0 15px;
   border-radius: 12px;
-  color: #052e05;
+  color: var(--deep-green);
   display: inline-block;
-  transform: rotate(-2deg); /* Subtle tilt like design */
   margin: 0 5px;
 }
 
@@ -51,24 +45,21 @@
   font-size: 1.5rem;
 }
 
-/* The Bridge Icon (Smiley) */
 .sf-bridge-icon {
   position: absolute;
-  right: -28px; /* Stick out to the right */
+  right: -28px;
   top: 50%;
   transform: translateY(-50%);
-  width: 56px;
-  height: 56px;
-  background-color: #dfffc9; /* Match background */
+  width: 70px;
+  height: 70px;
+  background-color: var(--light-green);
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 10;
-  border: 5px solid #ffffff; /* White border creates the "cutout" effect */
 }
 
-/* --- Right Content Panel --- */
 .sf-content-panel {
   flex: 1;
   display: flex;
@@ -88,7 +79,7 @@
 .sf-group {
   display: flex;
   flex-direction: column;
-  align-items: flex-end; /* RTL: Align labels to right */
+  align-items: flex-end;
   gap: 8px;
 }
 
@@ -105,7 +96,7 @@
   border-radius: 8px;
   font-size: 1rem;
   outline: none;
-  text-align: right; /* Text input from right */
+  text-align: right;
   transition: border-color 0.2s;
   box-sizing: border-box;
 }
@@ -119,13 +110,12 @@
   border-color: #aabfb3;
 }
 
-/* Password Rules List */
 .sf-rules-list {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
-  gap: 6px;
-  margin-top: -10px; /* Pull closer to password input */
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: -10px;
 }
 
 .sf-rule-item {
@@ -134,14 +124,13 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  flex-direction: row-reverse; /* Ensure dash is on right of text visually */
+  flex-direction: row-reverse;
 }
 
 .sf-dash {
   font-weight: bold;
 }
 
-/* Actions */
 .sf-actions {
   display: flex;
   gap: 15px;
@@ -167,7 +156,7 @@
 .sf-btn-submit {
   flex: 2;
   padding: 12px;
-  background-color: #aabfb3; /* Desaturated Sage Green */
+  background-color: #aabfb3;
   color: white;
   border: none;
   border-radius: 8px;
@@ -182,31 +171,4 @@
 
 .sf-btn-submit:hover {
   background-color: #92a99b;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .signup-form-container {
-    flex-direction: column;
-    height: auto;
-  }
-
-  .sf-visual-panel {
-    flex: none;
-    height: 250px;
-    width: auto;
-    margin: 15px 15px 0 15px;
-    border-radius: 20px 20px 5px 5px;
-  }
-
-  .sf-bridge-icon {
-    top: auto;
-    bottom: -28px;
-    right: 50%;
-    transform: translateX(50%);
-  }
-
-  .sf-content-panel {
-    padding: 50px 20px 30px 20px;
-  }
 }
