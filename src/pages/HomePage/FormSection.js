@@ -6,5 +6,6 @@ export const FormSection = () => {
     faTitle: "فرم ثبت‌نام",
     enTitle: "Signup Form",
     children: SignupForm(),
+    style: { padding: 0 },
   });
 };

@@ -3,29 +3,27 @@ import { Section } from "./Section.js";
 
 const slides = [
   {
-    imageSrc:
-      "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60",
+    imageSrc: "https://img9.irna.ir/d/r2/2019/06/16/4/156401680.jpg",
     title: "زیبایی طبیعت",
-    description: "تصویری زیبا از گل‌های آفتابگردان",
+    description: "تصویری زیبا از گل‌های آفتابگردان در مزارع خوی",
   },
   {
-    imageSrc:
-      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60",
+    imageSrc: "https://cdn.yjc.ir/files/fa/news/1402/1/11/17503403_676.jpg",
     title: "تصویری از جنس آرامش",
     description:
-      "تصویری زیبا از گل‌های آفتابگردان در ناحیه دشت‌های سرسبز رشته کوه‌های زاگرس",
+      "تصویری زیبا از طبیعت سرسبز در ناحیه دشت‌های رشته کوه‌های زاگرس (لـرستان)",
   },
   {
     imageSrc:
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60",
+      "https://howraz.com/mag/wp-content/uploads/2025/08/the-height-of-mount-damavand.jpg",
     title: "کوه‌های استوار",
-    description: "قله‌های پوشیده از برف در زمستان",
+    description: "قله‌ باشکوه دماوند پوشیده از برف در زمستان",
   },
   {
     imageSrc:
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60",
+      "https://img9.irna.ir/d/r2/2022/03/26/4/169556856.jpg?ts=1648290312477",
     title: "جنگل‌های سبز",
-    description: "طبیعت بکر جنگل‌های شمالی",
+    description: "طبیعت بکر جنگل‌های شمالی و مازندران",
   },
 ];
 

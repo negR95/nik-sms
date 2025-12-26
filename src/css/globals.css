@@ -23,6 +23,7 @@
   background-image: conic-gradient(at 4px 4px, transparent 75%, #f4f4f4 75%);
   background-attachment: fixed;
   background-position: center;
+  border-top: 16px solid var(--light-color);
 }
 
 #root {

@@ -1,7 +1,7 @@
 .signup-form-container {
   display: flex;
   background-color: #ffffff;
-  border-radius: 30px;
+  border-radius: 16px;
   width: 100%;
   min-height: 480px;
   position: relative;
@@ -16,8 +16,6 @@
   justify-content: center;
   padding: 60px;
   position: relative;
-  margin: 15px;
-  border-radius: 20px;
 }
 
 .sf-slogan {

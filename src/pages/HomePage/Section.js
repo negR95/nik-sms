@@ -3,7 +3,7 @@ import { Paper } from "../../components/Paper/index.js";
 import { element } from "../../framework/element.js";
 
 export const Section = (props = {}) => {
-  const { children, faTitle, enTitle } = props;
+  const { children, faTitle, enTitle, ...rest } = props;
 
   return Paper({
     color: "gray",
@@ -28,7 +28,7 @@ export const Section = (props = {}) => {
           }),
         ],
       }),
-      Paper({ children, style: { paddingInline: 0 } }),
+      Paper({ children, style: { paddingInline: 0, ...rest.style }, ...rest }),
     ],
   });
 };

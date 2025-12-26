@@ -7,4 +7,11 @@ export const iconsList = {
   question: "./src/assets/icons/question.svg",
   smile: "./src/assets/icons/smile.svg",
   users: "./src/assets/icons/users.svg",
+  flower: "./src/assets/icons/flower.svg",
+  sport: "./src/assets/icons/sport.svg",
+  flag: "./src/assets/icons/flag.svg",
+  leaf: "./src/assets/icons/leaf.svg",
+  play: "./src/assets/icons/play.svg",
+  "arrow-left": "./src/assets/icons/arrow-left.svg",
+  "flower-filled": "./src/assets/icons/flower-filled.svg",
 };
