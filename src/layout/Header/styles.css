@@ -4,6 +4,7 @@
   justify-content: center;
   margin-top: 4rem;
   top: 0;
+  z-index: 1000;
 }
 
 .header__wrapper {
@@ -18,5 +19,7 @@
 .my-name {
   font-weight: 600;
   color: var(--deep-green);
-  background: white;
+  background-color: white;
+  border-radius: 0.25rem;
+  padding: 0.15rem 0.25rem;
 }

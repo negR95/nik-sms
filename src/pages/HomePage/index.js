@@ -1,10 +1,16 @@
 import { element } from "../../framework/element.js";
-import { Form } from "./Form.js";
+import { FormSection } from "./FormSection.js";
 import { Hero } from "./Hero.js";
-import { RangeSlider } from "./RangeSlider.js";
-import { Slider } from "./Slider.js";
-import { TabMenu } from "./TabMenu.js";
+import { RangeSliderSection } from "./RangeSliderSection.js";
+import { SliderSection } from "./SliderSection.js";
+import { TabMenuSection } from "./TabMenuSection.js";
 
 export const HomePage = () => {
-  return element([Hero(), Slider(), TabMenu(), Form(), RangeSlider()]);
+  return element([
+    Hero(),
+    SliderSection(),
+    TabMenuSection(),
+    FormSection(),
+    RangeSliderSection(),
+  ]);
 };

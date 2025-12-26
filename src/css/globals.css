@@ -10,6 +10,12 @@
   outline-style: solid;
 } */
 
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
 :root {
   font-family: estedad-fd, sans-serif;
   background-color: white;

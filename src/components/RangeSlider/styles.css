@@ -1,0 +1,134 @@
+.range-slider-wrapper {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.rs-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.rs-value-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.rs-value-number {
+  font-size: 40px;
+  font-weight: bold;
+  color: var(--deep-green);
+}
+
+.rs-text {
+  margin-top: 0.8rem;
+  font-size: 1rem;
+  color: var(--deep-green);
+  font-weight: 500;
+}
+
+.rs-container {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  background-color: var(--light-green);
+  border-radius: 16px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+.rs-ruler {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.rs-tick-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+  width: 20px;
+}
+
+.rs-tick-line {
+  width: 1px;
+  height: 6px;
+  background-color: var(--deep-green);
+  opacity: 0.2;
+  position: absolute;
+  top: -35%;
+  transform: translateY(-50%);
+}
+
+.rs-tick-num {
+  font-size: 0.8rem;
+  color: var(--deep-green);
+  font-weight: 500;
+}
+
+.rs-input {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+  z-index: 1;
+  position: relative;
+  cursor: pointer;
+  margin: 0;
+  background-image: linear-gradient(var(--deep-green), var(--deep-green));
+  background-repeat: no-repeat;
+  box-shadow: 0 0 0 1px inset rgba(255, 255, 255, 0.5);
+}
+
+.rs-input::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  border-radius: 2px;
+}
+
+.rs-input::-moz-range-track {
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  border-radius: 2px;
+}
+
+.rs-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: var(--deep-green);
+  cursor: pointer;
+  margin-top: -4px;
+  transition: transform 0.1s;
+}
+
+.rs-input::-moz-range-thumb {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: var(--deep-green);
+  cursor: pointer;
+  margin-top: -4px;
+  transition: transform 0.1s;
+}
+
+.rs-input::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}

@@ -4,7 +4,8 @@ export const render = (tree, container) => {
   if (tree == null || tree === false) return;
 
   if (typeof tree === "string" || typeof tree === "number") {
-    container.appendChild(document.createTextNode(tree));
+    const textNode = document.createTextNode(tree);
+    container.appendChild(textNode);
     return;
   }
 
@@ -12,6 +13,7 @@ export const render = (tree, container) => {
     for (const child of tree) {
       render(child, container);
     }
+
     return;
   }
 

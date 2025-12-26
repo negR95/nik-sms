@@ -28,7 +28,7 @@ export const Section = (props = {}) => {
           }),
         ],
       }),
-      Paper({ children }),
+      Paper({ children, style: { paddingInline: 0 } }),
     ],
   });
 };

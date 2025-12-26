@@ -10,6 +10,10 @@
 /* COMPONENTS */
 @import url(../components/Button/styles.css);
 @import url(../components/Paper/styles.css);
+@import url(../components/Slider/styles.css);
+@import url(../components/TabMenu/styles.css);
+@import url(../components/Form/styles.css);
+@import url(../components/RangeSlider/styles.css);
 
 /* PAGES */
 @import url(../pages/HomePage/styles.css);

@@ -3,4 +3,6 @@ export const iconsList = {
   closed: "./src/assets/icons/closed.svg",
   chevron: "./src/assets/icons/chevron.svg",
   "light-green-dot": "./src/assets/icons/light-green-dot.svg",
+  landscape: "./src/assets/icons/landscape.svg",
+  question: "./src/assets/icons/question.svg",
 };
